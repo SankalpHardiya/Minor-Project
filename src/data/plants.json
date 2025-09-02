@@ -1,0 +1,498 @@
+[
+  {
+    "id": 1,
+    "name": "Aloe Vera",
+    "scientificName": "Aloe barbadensis",
+    "category": "Skincare",
+    "description": "A succulent plant with thick, fleshy leaves containing healing gel. It has been used for centuries to treat burns, wounds, and various skin conditions.",
+    "benefits": [
+      "Wound healing and burn treatment",
+      "Anti-inflammatory properties for skin irritations",
+      "Moisturizing and soothing effects"
+    ],
+    "images": [
+      "aloevera1.png",
+      "aloevera2.png",
+      "aloevera1.png"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Turmeric",
+    "scientificName": "Curcuma longa",
+    "category": "Healthcare",
+    "description": "A golden-yellow rhizome widely used in traditional medicine and cooking. Contains curcumin, a powerful compound with strong anti-inflammatory and antioxidant properties.",
+    "benefits": [
+      "Anti-inflammatory effects",
+      "Antioxidant properties",
+      "Joint health support"
+    ],
+    "images": [
+      "turmeric.png"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Echinacea",
+    "scientificName": "Echinacea purpurea",
+    "category": "Immunity",
+    "description": "A purple coneflower native to North America, commonly used to boost immune system function. Traditional remedy for preventing and treating common cold and respiratory infections.",
+    "benefits": [
+      "Immune system support",
+      "Cold and flu prevention",
+      "Upper respiratory infection treatment"
+    ],
+    "images": [
+      "echinacea.png"
+      
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Ginger",
+    "scientificName": "Zingiber officinale",
+    "category": "Healthcare",
+    "description": "A flowering plant root with a spicy, warming flavor used extensively in traditional medicine. Known for its digestive benefits and anti-nausea properties.",
+    "benefits": [
+      "Nausea and motion sickness relief",
+      "Digestive support",
+      "Anti-inflammatory properties"
+    ],
+    "images": [
+      "ginger.png"
+      
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Garlic",
+    "scientificName": "Allium sativum",
+    "category": "Healthcare",
+    "description": "A bulbous plant used both as food and medicine for thousands of years. Contains allicin and other sulfur compounds that provide cardiovascular and antimicrobial benefits.",
+    "benefits": [
+      "Blood pressure reduction",
+      "Cholesterol management",
+      "Antimicrobial effects"
+    ],
+    "images": [
+      "garlic.png"
+      
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Ashwagandha",
+    "scientificName": "Withania somnifera",
+    "category": "Healthcare",
+    "description": "An adaptogenic herb from Ayurvedic tradition with tuberous roots used to help the body manage stress. Known as 'Indian Winter Cherry' for its rejuvenating properties.",
+    "benefits": [
+      "Stress reduction",
+      "Energy enhancement",
+      "Sleep quality improvement"
+    ],
+    "images": [
+      "ashwagandha.png"
+     
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Lavender",
+    "scientificName": "Lavandula angustifolia",
+    "category": "Healthcare",
+    "description": "A fragrant purple-flowered herb native to the Mediterranean region. Widely used in aromatherapy and traditional medicine for its calming and relaxing properties.",
+    "benefits": [
+      "Stress and anxiety reduction",
+      "Sleep improvement",
+      "Aromatherapeutic benefits"
+    ],
+    "images": [
+      "lavender.png"
+   
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Chamomile",
+    "scientificName": "Matricaria chamomilla",
+    "category": "Healthcare",
+    "description": "A daisy-like herb with small white flowers and a sweet, apple-like fragrance. One of the most popular herbal teas worldwide, known for its gentle calming effects.",
+    "benefits": [
+      "Sleep quality improvement",
+      "Anxiety reduction",
+      "Digestive comfort"
+    ],
+    "images": [
+      "chamomile.png"
+      
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Tea Tree",
+    "scientificName": "Melaleuca alternifolia",
+    "category": "Skincare",
+    "description": "An Australian native tree whose leaves produce essential oil with powerful antimicrobial properties. Widely used in natural skincare and topical treatments.",
+    "benefits": [
+      "Antimicrobial action",
+      "Acne treatment",
+      "Fungal infection relief"
+    ],
+    "images": [
+      "tea.png"
+      
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Calendula",
+    "scientificName": "Calendula officinalis",
+    "category": "Skincare",
+    "description": "Also known as pot marigold, this bright orange flower has been used medicinally for centuries. Particularly valued for wound healing and skin care applications.",
+    "benefits": [
+      "Wound healing",
+      "Skin inflammation reduction",
+      "Antimicrobial properties"
+    ],
+    "images": [
+    "calendula.png"
+
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Elderberry",
+    "scientificName": "Sambucus canadensis",
+    "category": "Immunity",
+    "description": "Dark purple berries from the elder tree, rich in antioxidants and vitamins. Traditional European remedy for immune support and respiratory health.",
+    "benefits": [
+      "Immune system boost",
+      "Cold and flu prevention",
+      "Antioxidant properties"
+    ],
+    "images": [
+      "elderberry.png"
+  
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Ginseng",
+    "scientificName": "Panax ginseng",
+    "category": "Healthcare",
+    "description": "A root highly valued in traditional Chinese medicine as an adaptogen. Known for its ability to help the body adapt to stress and enhance overall vitality.",
+    "benefits": [
+      "Energy enhancement",
+      "Cognitive function improvement",
+      "Stress adaptation support"
+    ],
+    "images": [
+      "ginseng.png"
+
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Peppermint",
+    "scientificName": "Mentha piperita",
+    "category": "Healthcare",
+    "description": "A hybrid mint plant with a refreshing, cooling menthol flavor. Widely used for digestive comfort and respiratory support in traditional medicine.",
+    "benefits": [
+      "Digestive support",
+      "Nausea relief",
+      "Respiratory comfort"
+    ],
+    "images": [
+      "pepermint.png"
+
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Holy Basil",
+    "scientificName": "Ocimum sanctum",
+    "category": "Healthcare",
+    "description": "Also known as Tulsi, this sacred herb in Ayurvedic medicine is revered for its adaptogenic properties. Considered the 'Queen of Herbs' in traditional Indian medicine.",
+    "benefits": [
+      "Respiratory health support",
+      "Stress adaptation",
+      "Immune system enhancement"
+    ],
+    "images": [
+      "basil.png"
+
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Goldenseal",
+    "scientificName": "Hydrastis canadensis",
+    "category": "Immunity",
+    "description": "A perennial herb native to eastern North America with bright yellow roots. Traditional Native American medicine for infections and immune support.",
+    "benefits": [
+      "Antimicrobial action",
+      "Immune system support",
+      "Digestive health"
+    ],
+    "images": [
+      "goldenseal.png"
+
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Yarrow",
+    "scientificName": "Achillea millefolium",
+    "category": "Skincare",
+    "description": "A flowering plant with feathery leaves and white flower clusters. Named after Achilles, who reportedly used it to treat wounds during the Trojan War.",
+    "benefits": [
+      "Wound healing",
+      "Anti-inflammatory effects",
+      "Skin irritation relief"
+    ],
+    "images": [
+      "yarrow.png"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Ginkgo",
+    "scientificName": "Ginkgo biloba",
+    "category": "Healthcare",
+    "description": "One of the oldest living tree species on Earth, dating back 270 million years. Its fan-shaped leaves are used to support cognitive function and circulation.",
+    "benefits": [
+      "Cognitive function support",
+      "Blood circulation improvement",
+      "Memory enhancement"
+    ],
+    "images": [
+      "ginkgo.png"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Valerian",
+    "scientificName": "Valeriana officinalis",
+    "category": "Healthcare",
+    "description": "A perennial flowering plant whose roots have been used as a natural sedative for over 2,000 years. Known for its distinctive earthy aroma and calming effects.",
+    "benefits": [
+      "Sleep quality improvement",
+      "Anxiety reduction",
+      "Nervous system calming"
+    ],
+    "images": [
+      "valerian.png"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Milk Thistle",
+    "scientificName": "Silybum marianum",
+    "category": "Healthcare",
+    "description": "A spiny plant with purple flowers and distinctive white-veined leaves. Contains silymarin, a compound specifically beneficial for liver health and detoxification.",
+    "benefits": [
+      "Liver protection",
+      "Hepatic detoxification",
+      "Antioxidant properties"
+    ],
+    "images": [
+      "milkthistle.png"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Dandelion",
+    "scientificName": "Taraxacum officinale",
+    "category": "Healthcare",
+    "description": "A common yellow flowering plant often considered a weed, but highly valued in herbal medicine. Both leaves and roots are used for liver and digestive support.",
+    "benefits": [
+      "Liver detoxification support",
+      "Digestive health",
+      "Diuretic properties"
+    ],
+    "images": [
+      "dandelion.png"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Eucalyptus",
+    "scientificName": "Eucalyptus globulus",
+    "category": "Healthcare",
+    "description": "An Australian native tree with distinctive aromatic leaves that produce essential oils. Widely used for respiratory support and aromatherapy applications.",
+    "benefits": [
+      "Respiratory decongestant",
+      "Antimicrobial action",
+      "Aromatherapeutic benefits"
+    ],
+    "images": [
+      "eucalyptus.png"
+
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Rosemary",
+    "scientificName": "Rosmarinus officinalis",
+    "category": "Healthcare",
+    "description": "An aromatic evergreen herb with needle-like leaves and a pine-like fragrance. Known for its memory-enhancing properties and high antioxidant content.",
+    "benefits": [
+      "Memory enhancement",
+      "Antioxidant effects",
+      "Circulation improvement"
+    ],
+    "images": [
+      "rosemary.png"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Sage",
+    "scientificName": "Salvia officinalis",
+    "category": "Healthcare",
+    "description": "An aromatic herb with gray-green leaves, traditionally used for cognitive support and women's health. Has a strong, slightly bitter flavor with antimicrobial properties.",
+    "benefits": [
+      "Cognitive support",
+      "Antimicrobial properties",
+      "Hormonal balance support"
+    ],
+    "images": [
+      "sage.png"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Thyme",
+    "scientificName": "Thymus vulgaris",
+    "category": "Healthcare",
+    "description": "A small perennial herb with tiny aromatic leaves and potent antimicrobial properties. Traditional remedy for respiratory issues and digestive support.",
+    "benefits": [
+      "Antimicrobial action",
+      "Respiratory support",
+      "Digestive health"
+    ],
+    "images": [
+      "thyme.png"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Oregano",
+    "scientificName": "Origanum vulgare",
+    "category": "Healthcare",
+    "description": "A culinary and medicinal herb with strong antimicrobial compounds, particularly carvacrol and thymol. Effective against bacterial and fungal infections.",
+    "benefits": [
+      "Antimicrobial properties",
+      "Antioxidant effects",
+      "Immune system support"
+    ],
+    "images": [
+      "oregano.png"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Licorice Root",
+    "scientificName": "Glycyrrhiza glabra",
+    "category": "Healthcare",
+    "description": "A sweet-tasting root that's 50 times sweeter than sugar, used in traditional medicine for respiratory and digestive support. Contains glycyrrhizin with anti-inflammatory properties.",
+    "benefits": [
+      "Respiratory support",
+      "Anti-inflammatory properties",
+      "Digestive comfort"
+    ],
+    "images": [
+      "licorice.png"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Nettle",
+    "scientificName": "Urtica dioica",
+    "category": "Healthcare",
+    "description": "A perennial plant with stinging leaves that provide numerous health benefits when properly prepared. Rich in vitamins, minerals, and anti-inflammatory compounds.",
+    "benefits": [
+      "Allergy relief",
+      "Anti-inflammatory properties",
+      "Nutrient density"
+    ],
+    "images": [
+      "nettle.png"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Feverfew",
+    "scientificName": "Tanacetum parthenium",
+    "category": "Healthcare",
+    "description": "A daisy-like flowering herb with small white flowers traditionally used for fever reduction. Modern research focuses on its potential for migraine prevention.",
+    "benefits": [
+      "Migraine prevention",
+      "Fever reduction",
+      "Anti-inflammatory effects"
+    ],
+    "images": [
+      "feverfew.png"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Cinnamon",
+    "scientificName": "Cinnamomum verum",
+    "category": "Healthcare",
+    "description": "The inner bark of evergreen trees, prized for its sweet, warming flavor and medicinal properties. Contains compounds that support blood sugar regulation and cardiovascular health.",
+    "benefits": [
+      "Blood sugar regulation",
+      "Antimicrobial properties",
+      "Antioxidant effects"
+    ],
+    "images": [
+      "cinnamon.png"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Willow Bark",
+    "scientificName": "Salix alba",
+    "category": "Healthcare",
+    "description": "The bark of the white willow tree containing salicin, the precursor to aspirin. Used for thousands of years as a natural pain reliever and anti-inflammatory remedy.",
+    "benefits": [
+      "Pain relief",
+      "Anti-inflammatory effects",
+      "Fever reduction"
+    ],
+    "images": [
+      "willow.png"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Astragalus",
+    "scientificName": "Astragalus membranaceus",
+    "category": "Immunity",
+    "description": "A root herb from traditional Chinese medicine known for its immune-supporting properties. Used for centuries to boost energy, reduce fatigue, and enhance overall vitality.",
+    "benefits": [
+      "Immune system enhancement",
+      "Energy boosting",
+      "Adaptogenic properties"
+    ],
+    "images": [
+      "astra.png"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Witch Hazel",
+    "scientificName": "Hamamelis virginiana",
+    "category": "Skincare",
+    "description": "A deciduous shrub whose bark and leaves contain high levels of tannins. Widely used as a natural astringent for skin care and wound healing applications.",
+    "benefits": [
+      "Astringent properties",
+      "Skin toning",
+      "Anti-inflammatory effects"
+    ],
+    "images": [
+      "witch.png"
+    ]
+  }
+]

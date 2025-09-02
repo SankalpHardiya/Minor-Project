@@ -1,0 +1,604 @@
+/* Base Styles */
+.search-bar {
+  margin: 1rem auto;
+  text-align: center;
+}
+
+.search-bar input {
+  width: 60%;
+  max-width: 400px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: 2px solid #2a9d8f;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.search-bar input:focus {
+  border-color: #21867a;
+  box-shadow: 0 0 8px rgba(42, 157, 143, 0.4);
+}
+
+.no-results {
+  font-size: 1.2rem;
+  color: #e63946;
+  margin-top: 2rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+.plant-info-container {
+  padding: 2rem;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+.plant-info-container h1 {
+  font-size: 2.5rem;
+  color: #2a9d8f;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.plant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+  padding: 1rem 0;
+  justify-items: center;
+}
+
+.flip-card {
+  background-color: transparent;
+  width: 280px;
+  height: 360px;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: left;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  background: #f0f0f0;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.flip-card-front {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.flip-card-front h2 {
+  margin-top: 0.5rem;
+  color: #2a9d8f;
+  font-size: 1.2rem;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.plant-image {
+  width: 100%;
+  height: 70%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+  background: linear-gradient(135deg, #2a9d8f, #21867a);
+  color: white;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 1.5rem 1rem;
+}
+
+.flip-card-back h2 {
+  margin-bottom: 1rem;
+  color: #fff;
+  font-size: 1.3rem;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 0.5rem;
+}
+
+.flip-card-back p {
+  margin-bottom: 0.8rem;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.flip-card-back strong {
+  color: #e8f5e9;
+}
+
+/* RESPONSIVE MEDIA QUERIES */
+
+/* Extra Large Screens (1400px and up) */
+@media (min-width: 1400px) {
+  .plant-info-container {
+    padding: 3rem 4rem;
+  }
+  
+  .plant-info-container h1 {
+    font-size: 3rem;
+  }
+  
+  .plant-grid {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+    max-width: 1400px;
+    margin: 2rem auto 0;
+  }
+  
+  .flip-card {
+    width: 320px;
+    height: 400px;
+  }
+  
+  .search-bar input {
+    max-width: 500px;
+    padding: 12px 18px;
+    font-size: 1.1rem;
+  }
+}
+
+/* Large Screens (1200px to 1399px) */
+@media (max-width: 1399px) and (min-width: 1200px) {
+  .plant-info-container {
+    padding: 2.5rem 3rem;
+  }
+  
+  .plant-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .flip-card {
+    width: 300px;
+    height: 380px;
+  }
+}
+
+/* Medium Large Screens (992px to 1199px) */
+@media (max-width: 1199px) and (min-width: 992px) {
+  .plant-info-container {
+    padding: 2rem;
+  }
+  
+  .plant-info-container h1 {
+    font-size: 2.3rem;
+  }
+  
+  .plant-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+  }
+  
+  .search-bar input {
+    width: 70%;
+  }
+}
+
+/* Medium Screens - Tablets (768px to 991px) */
+@media (max-width: 991px) and (min-width: 768px) {
+  .plant-info-container {
+    padding: 1.5rem;
+  }
+  
+  .plant-info-container h1 {
+    font-size: 2.1rem;
+  }
+  
+  .plant-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.8rem;
+  }
+  
+  .flip-card {
+    width: 250px;
+    height: 340px;
+  }
+  
+  .search-bar input {
+    width: 80%;
+    max-width: 350px;
+  }
+  
+  .flip-card-back {
+    padding: 1.2rem 0.8rem;
+  }
+  
+  .flip-card-back h2 {
+    font-size: 1.2rem;
+  }
+  
+  .flip-card-back p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Small Tablets and Large Phones (576px to 767px) */
+@media (max-width: 767px) and (min-width: 576px) {
+  .plant-info-container {
+    padding: 1.2rem;
+  }
+  
+  .plant-info-container h1 {
+    font-size: 1.9rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .plant-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .flip-card {
+    width: 220px;
+    height: 320px;
+  }
+  
+  .search-bar {
+    margin: 0.8rem auto;
+  }
+  
+  .search-bar input {
+    width: 90%;
+    max-width: 300px;
+    padding: 8px 12px;
+  }
+  
+  .flip-card-front h2 {
+    font-size: 1.1rem;
+  }
+  
+  .flip-card-back {
+    padding: 1rem 0.7rem;
+  }
+  
+  .flip-card-back h2 {
+    font-size: 1.1rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .flip-card-back p {
+    font-size: 0.85rem;
+    margin-bottom: 0.6rem;
+  }
+}
+
+/* Small Phones (480px to 575px) */
+@media (max-width: 575px) and (min-width: 480px) {
+  .plant-info-container {
+    padding: 1rem;
+  }
+  
+  .plant-info-container h1 {
+    font-size: 1.7rem;
+  }
+  
+  .plant-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.2rem;
+  }
+  
+  .flip-card {
+    width: 200px;
+    height: 300px;
+  }
+  
+  .search-bar input {
+    width: 95%;
+    max-width: 280px;
+    font-size: 0.95rem;
+  }
+  
+  .flip-card-front h2 {
+    font-size: 1rem;
+  }
+  
+  .flip-card-back {
+    padding: 0.8rem 0.6rem;
+  }
+  
+  .flip-card-back h2 {
+    font-size: 1rem;
+  }
+  
+  .flip-card-back p {
+    font-size: 0.8rem;
+  }
+  
+  .no-results {
+    font-size: 1.1rem;
+  }
+}
+
+/* Extra Small Phones (375px to 479px) */
+@media (max-width: 479px) and (min-width: 375px) {
+  .plant-info-container {
+    padding: 0.8rem;
+  }
+  
+  .plant-info-container h1 {
+    font-size: 1.5rem;
+    margin-bottom: 0.6rem;
+  }
+  
+  .plant-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+  
+  .flip-card {
+    width: 100%;
+    max-width: 280px;
+    height: 280px;
+    margin: 0 auto;
+  }
+  
+  .search-bar {
+    margin: 0.6rem auto;
+  }
+  
+  .search-bar input {
+    width: 100%;
+    max-width: 250px;
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+  
+  .flip-card-front h2 {
+    font-size: 0.95rem;
+  }
+  
+  .flip-card-back {
+    padding: 0.7rem 0.5rem;
+  }
+  
+  .flip-card-back h2 {
+    font-size: 0.95rem;
+    margin-bottom: 0.6rem;
+  }
+  
+  .flip-card-back p {
+    font-size: 0.75rem;
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* Ultra Small Screens (320px to 374px) */
+@media (max-width: 374px) {
+  .plant-info-container {
+    padding: 0.5rem;
+  }
+  
+  .plant-info-container h1 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .plant-grid {
+    gap: 0.8rem;
+    margin-top: 1rem;
+  }
+  
+  .flip-card {
+    width: 100%;
+    max-width: 260px;
+    height: 260px;
+  }
+  
+  .search-bar input {
+    width: 100%;
+    max-width: 220px;
+    padding: 6px 8px;
+    font-size: 0.85rem;
+  }
+  
+  .flip-card-front h2 {
+    font-size: 0.9rem;
+  }
+  
+  .flip-card-back {
+    padding: 0.6rem 0.4rem;
+  }
+  
+  .flip-card-back h2 {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .flip-card-back p {
+    font-size: 0.7rem;
+    margin-bottom: 0.4rem;
+  }
+  
+  .no-results {
+    font-size: 1rem;
+    margin-top: 1.5rem;
+  }
+}
+
+/* Landscape Orientation for Mobile Devices */
+@media (max-height: 500px) and (orientation: landscape) {
+  .plant-info-container {
+    padding: 0.5rem 1rem;
+  }
+  
+  .plant-info-container h1 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .plant-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .flip-card {
+    width: 180px;
+    height: 240px;
+  }
+  
+  .search-bar {
+    margin: 0.5rem auto;
+  }
+  
+  .flip-card-back {
+    padding: 0.5rem;
+  }
+  
+  .flip-card-back h2 {
+    font-size: 0.9rem;
+    margin-bottom: 0.4rem;
+  }
+  
+  .flip-card-back p {
+    font-size: 0.7rem;
+    margin-bottom: 0.3rem;
+  }
+}
+
+/* Touch Device Optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .flip-card:active .flip-card-inner {
+    transform: rotateY(180deg);
+  }
+  
+  .flip-card {
+    transition: transform 0.2s ease;
+  }
+  
+  .flip-card:active {
+    transform: scale(0.98);
+  }
+}
+
+/* High DPI Displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .flip-card-front,
+  .flip-card-back {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* Reduced Motion for Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .flip-card-inner {
+    transition: none;
+  }
+  
+  .flip-card:hover .flip-card-inner {
+    transform: none;
+  }
+  
+  .plant-image {
+    transition: none;
+  }
+  
+  .search-bar input {
+    transition: none;
+  }
+}
+
+/* Focus States for Accessibility */
+.search-bar input:focus {
+  outline: 2px solid #2a9d8f;
+  outline-offset: 2px;
+}
+
+.flip-card:focus-within {
+  outline: 2px solid #2a9d8f;
+  outline-offset: 2px;
+  border-radius: 12px;
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  .plant-info-container {
+    background-color: #1a1a1a;
+    color: #fff;
+  }
+  
+  .plant-info-container h1 {
+    color: #4fd1c7;
+  }
+  
+  .flip-card-front {
+    background: #2d2d2d;
+  }
+  
+  .flip-card-front h2 {
+    color: #4fd1c7;
+  }
+  
+  .search-bar input {
+    background-color: #2d2d2d;
+    color: #fff;
+    border-color: #4fd1c7;
+  }
+  
+  .search-bar input::placeholder {
+    color: #aaa;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .search-bar {
+    display: none;
+  }
+  
+  .plant-grid {
+    display: block;
+  }
+  
+  .flip-card {
+    break-inside: avoid;
+    margin-bottom: 1rem;
+    width: 100%;
+    height: auto;
+  }
+  
+  .flip-card-inner {
+    transform: none;
+  }
+  
+  .flip-card-back {
+    position: static;
+    transform: none;
+    margin-top: 1rem;
+  }
+}
